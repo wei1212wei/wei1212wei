@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Linwei (`@wei1212wei`) 👋
 
-<!--
-**wei1212wei/wei1212wei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie developer from Taiwan building **100% local-first Chrome extensions, AI coding utilities, and zero-login browser tools** — zero cloud lock-in, zero monthly SaaS tax.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧩 Free Local-First Tools (Live)
+
+- **[FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh)** — Click any broken UI element to copy an annotated screenshot + DOM/CSS + console errors + failed API responses (secrets auto-redacted) into a 1-shot AI fix prompt.
+- **[PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod)** — Type `/shortcut` in any web chat or text box to expand reusable prompt templates with `{{variable|default}}` modals (supports EN & 繁體中文).
+- **[InvoiceLocal (Free Web App)](https://famous-selkie-e25bf2.netlify.app)** — Zero-watermark, zero-login bilingual (EN / 繁體中文) PDF Invoice, Quote & Receipt Generator with 5 currencies & auto-tax.
+- **[AgentRules Generator (Free Web App)](https://preeminent-tiramisu-cb3bac.netlify.app)** — Generate clean `AGENTS.md` / `CLAUDE.md` guardrails for AI coding agents in 5 seconds.
+- **[PolicyCraft Local (Free Web App)](https://spiffy-concha-0d7e68.netlify.app)** — Generate Chrome Web Store & SaaS `privacy.html` in 10 seconds.
+
+---
+
+### 🛠️ Open-Source Utilities (MIT)
+
+- **[chrome-web-store-preflight](https://github.com/wei1212wei/chrome-web-store-preflight)** — Zero-dependency CLI catching Manifest V3 limits, PNG alpha-channel screenshot rejections & "Yellow Argon" keyword-spam triggers.
+- **[agents-md-templates](https://github.com/wei1212wei/agents-md-templates)** — Short, enforceable `AGENTS.md` & `CLAUDE.md` starter templates.
+- **[chrome-extension-gumroad-license-mv3](https://github.com/wei1212wei/chrome-extension-gumroad-license-mv3)** — Zero-backend (`$0/mo` server) Gumroad license verification for Manifest V3 Chrome extensions.
+
+---
+
+### 📚 Indie Shipping Guides & Free Starter Pack
+
+- **[16 EN & 繁體中文 Shipping Guides + Free Profit Calculator](https://magenta-kitten-37c332.netlify.app/guides/)**
+- **[Free `$0` Indie Builder & Taiwan Freelancer Starter Pack](https://weiwave3.gumroad.com/l/dpxrvc)**
+- **[Full Storefront (Use code `LAUNCH25` for 25% off any Pro Lifetime license or Kit)](https://weiwave3.gumroad.com/)**
