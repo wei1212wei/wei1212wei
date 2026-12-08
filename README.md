@@ -19,6 +19,8 @@ Indie developer from Taiwan building **100% local-first Chrome extensions, AI co
 - **[chrome-web-store-preflight](https://github.com/wei1212wei/chrome-web-store-preflight)** — Zero-dependency CLI catching Manifest V3 limits, PNG alpha-channel screenshot rejections & "Yellow Argon" keyword-spam triggers.
 - **[agents-md-templates](https://github.com/wei1212wei/agents-md-templates)** — Short, enforceable `AGENTS.md` & `CLAUDE.md` starter templates.
 - **[chrome-extension-gumroad-license-mv3](https://github.com/wei1212wei/chrome-extension-gumroad-license-mv3)** — Zero-backend (`$0/mo` server) Gumroad license verification for Manifest V3 Chrome extensions.
+- **[ai-slash-prompts](https://github.com/wei1212wei/ai-slash-prompts)** — 30 parameterized `{{variable|default}}` EN & 繁體中文 AI slash prompts (Markdown + ready-to-import JSON).
+- **[taiwan-freelance-checklist](https://github.com/wei1212wei/taiwan-freelance-checklist)** — 台灣自由接案報價與收款防踩雷手冊 + 勞報單／二代健保速查表（EN & 繁體中文）.
 
 ---
 
