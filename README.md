@@ -1,31 +1,25 @@
-# Hi, I'm Linwei (`@wei1212wei`) 👋
+# Hi, I'm Linwei (`@wei1212wei`) — Local-First Indie Builder 👋
 
-Indie developer from Taiwan building **100% local-first Chrome extensions, AI coding utilities, and zero-login browser tools** — zero cloud lock-in, zero monthly SaaS tax.
+I build **zero-backend, privacy-first browser tools, Chrome extensions, and Taiwan freelancer utilities** that run 100% locally in your browser (no cloud uploads, no trackers, no subscriptions).
 
----
+## 🇹🇼 Free Local-First Taiwan Tools (Live on GitHub Pages)
+👉 **All-in-One Tools Hub**: https://wei1212wei.github.io/
 
-### 🧩 Free Local-First Tools (Live)
+- 💬 **[tw-freelance-scripts](https://wei1212wei.github.io/tw-freelance-scripts/)** — 台灣接案 LINE／Email 防殺價・防改稿・高情商催款話術產生器（6 大情境 × 3 種語氣一鍵複製）
+- 🧧 **[tw-year-end-calc](https://wei1212wei.github.io/tw-year-end-calc/)** — 2027 台灣年終獎金扣繳 5%・二代健保 4 倍投保額＋離職特休折現與預告期計算機
+- 🛡️ **[tw-id-watermark](https://wei1212wei.github.io/tw-id-watermark/)** — 台灣身分證／證件影本純本機防盜浮水印（0 上傳・自動清 EXIF GPS・正反面合圖與 A4 PDF）
+- 📄 **[tw-labor-receipt](https://wei1212wei.github.io/tw-labor-receipt/)** — 2026 台灣勞務報酬單 A4 PDF 產生器（9A/9B/50 自動扣繳＋二代健保＋身分證浮水印）
+- 🧮 **[tw-freelance-calc](https://wei1212wei.github.io/tw-freelance-calc/)** — 台灣接案實拿與反推報價計算機（支援職業工會免扣健保）
 
-- **[FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh)** — Click any broken UI element to copy an annotated screenshot + DOM/CSS + console errors + failed API responses (secrets auto-redacted) into a 1-shot AI fix prompt.
-- **[PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod)** — Type `/shortcut` in any web chat or text box to expand reusable prompt templates with `{{variable|default}}` modals (supports EN & 繁體中文).
-- **[InvoiceLocal (Free Web App)](https://famous-selkie-e25bf2.netlify.app)** — Zero-watermark, zero-login bilingual (EN / 繁體中文) PDF Invoice, Quote & Receipt Generator with 5 currencies & auto-tax.
-- **[AgentRules Generator (Free Web App)](https://preeminent-tiramisu-cb3bac.netlify.app)** — Generate clean `AGENTS.md` / `CLAUDE.md` guardrails for AI coding agents in 5 seconds.
-- **[PolicyCraft Local (Free Web App)](https://spiffy-concha-0d7e68.netlify.app)** — Generate Chrome Web Store & SaaS `privacy.html` in 10 seconds.
+## 🧩 Live Chrome Extensions & Developer Open-Source Repos
+- **FixPacket** ([Chrome Web Store](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh)) — 1-click screenshot + console + failed network bug-report packer for Claude Code & Cursor
+- **PromptSlash** ([Chrome Web Store](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod)) — Local-first `/slash` prompt launcher for ChatGPT, Claude & Gemini
+- **[chrome-web-store-preflight](https://github.com/wei1212wei/chrome-web-store-preflight)** — Zero-dependency Chrome Web Store Manifest V3 rejection preflight CLI
+- **[chrome-extension-gumroad-license-mv3](https://github.com/wei1212wei/chrome-extension-gumroad-license-mv3)** — Zero-backend MV3 Gumroad license verification helper
+- **[agents-md-templates](https://github.com/wei1212wei/agents-md-templates)** — Concise `AGENTS.md` / `CLAUDE.md` templates for AI coding agents
+- **[ai-slash-prompts](https://github.com/wei1212wei/ai-slash-prompts)** — 30 parameterized EN + zh-TW AI coding & workflow prompts
 
----
-
-### 🛠️ Open-Source Utilities (MIT)
-
-- **[chrome-web-store-preflight](https://github.com/wei1212wei/chrome-web-store-preflight)** — Zero-dependency CLI catching Manifest V3 limits, PNG alpha-channel screenshot rejections & "Yellow Argon" keyword-spam triggers.
-- **[agents-md-templates](https://github.com/wei1212wei/agents-md-templates)** — Short, enforceable `AGENTS.md` & `CLAUDE.md` starter templates.
-- **[chrome-extension-gumroad-license-mv3](https://github.com/wei1212wei/chrome-extension-gumroad-license-mv3)** — Zero-backend (`$0/mo` server) Gumroad license verification for Manifest V3 Chrome extensions.
-- **[ai-slash-prompts](https://github.com/wei1212wei/ai-slash-prompts)** — 30 parameterized `{{variable|default}}` EN & 繁體中文 AI slash prompts (Markdown + ready-to-import JSON).
-- **[taiwan-freelance-checklist](https://github.com/wei1212wei/taiwan-freelance-checklist)** — 台灣自由接案報價與收款防踩雷手冊 + 勞報單／二代健保速查表（EN & 繁體中文）.
-
----
-
-### 📚 Indie Shipping Guides & Free Starter Pack
-
-- **[16 EN & 繁體中文 Shipping Guides + Free Profit Calculator](https://magenta-kitten-37c332.netlify.app/guides/)**
-- **[Free `$0` Indie Builder & Taiwan Freelancer Starter Pack](https://weiwave3.gumroad.com/l/dpxrvc)**
-- **[Full Storefront (Use code `LAUNCH25` for 25% off any Pro Lifetime license or Kit)](https://weiwave3.gumroad.com/)**
+## 💼 Kits & Freebies
+- 🎁 **[Free $0+ Indie Builder & Taiwan Freelancer Starter Pack](https://weiwave3.gumroad.com/l/dpxrvc)**
+- ⚡ **[2026 台灣接案請款與防踩雷全套 Word／Excel 實戰包（自動 75 折約 NT$223）](https://weiwave3.gumroad.com/l/tw-freelance-kit/LAUNCH25)**
+- ✍️ **Technical & Privacy Guides on Medium**: https://medium.com/@wei1212wei
