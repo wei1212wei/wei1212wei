@@ -1,29 +1,44 @@
-# Hi, I'm Linwei (`@wei1212wei`) — Local-First Indie Builder 👋
+# Hi, I'm Linwei — LocalFirst Indie Studio
 
-I build **zero-backend, privacy-first browser tools, Chrome MV3 extensions, and Taiwan freelancer utilities** that run 100% locally in your browser (no cloud uploads, no trackers, no subscriptions).
+Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-👉 **All-in-One Free Tools Hub (9 Local-First Web Apps)**: https://wei1212wei.github.io/
+- **All 16 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
+- **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
-## 🌐 Free Global Developer Tools (EN · MIT · Zero-Backend)
-- 🤖 **[agents-md-generator](https://wei1212wei.github.io/agents-md-generator/)** — Instant stack-aware `AGENTS.md`, `CLAUDE.md` & `.cursorrules` generator (<35 lines, 1-click download)
-- 🔍 **[chrome-mv3-manifest-checker](https://wei1212wei.github.io/chrome-mv3-manifest-checker/)** — Chrome Web Store MV3 & "Yellow Argon" rejection checker + Privacy Tab copy generator
-- 🐞 **[ai-bug-prompt-builder](https://wei1212wei.github.io/ai-bug-prompt-builder/)** — Structured XML bug prompt builder for Claude Code & Cursor with local secret redaction
-- **[chrome-web-store-preflight](https://github.com/wei1212wei/chrome-web-store-preflight)** — Zero-dependency CWS MV3 preflight CLI (`v1.0.0`)
-- **[chrome-extension-gumroad-license-mv3](https://github.com/wei1212wei/chrome-extension-gumroad-license-mv3)** — Zero-backend MV3 Gumroad license verifier
+---
 
-## 🧩 Live Chrome Extensions (Chrome Web Store)
-- **FixPacket** ([Chrome Web Store](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh)) — 1-click screenshot + console + failed API bug-report packer for Claude Code & Cursor
-- **PromptSlash** ([Chrome Web Store](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod)) — Local-first `/slash` prompt launcher for ChatGPT, Claude & Gemini
+### Global Developer & AI Coding Tools (Free, MIT)
 
-## 🇹🇼 Free Local-First Taiwan Tools (繁體中文)
-- 💬 **[tw-freelance-scripts](https://wei1212wei.github.io/tw-freelance-scripts/)** — 台灣接案 LINE 防殺價・防改稿・催款高情商話術產生器
-- 🧧 **[tw-year-end-calc](https://wei1212wei.github.io/tw-year-end-calc/)** — 2027 台灣年終獎金 5% 扣繳・二代健保 4 倍投保額＋離職特休折現計算機
-- 🛡️ **[tw-id-watermark](https://wei1212wei.github.io/tw-id-watermark/)** (`v1.1.0`) — 台灣身分證／證件影本純本機防盜浮水印（EXIF 自動轉正＋輕量 JPG）
-- 📄 **[tw-labor-receipt](https://wei1212wei.github.io/tw-labor-receipt/)** — 2026 台灣勞務報酬單 A4 PDF 產生器（9A/9B/50＋二代健保）
-- 🧮 **[tw-freelance-calc](https://wei1212wei.github.io/tw-freelance-calc/)** — 台灣接案實拿與反推報價計算機
+| Tool | What it does |
+| :--- | :--- |
+| [LLM Token Counter & API Cost Calculator](https://wei1212wei.github.io/llm-token-cost-calculator/) | Count EN/Code/CJK tokens locally, simulate 90% prompt caching & compare 8 models (Claude 4, GPT-4.1, Gemini 2.5, DeepSeek V3) |
+| [AGENTS.md / CLAUDE.md Generator](https://wei1212wei.github.io/agents-md-generator/) | Generate concise (`<35`-line) stack-specific AI coding guardrails |
+| [AI Bug Report Prompt Builder](https://wei1212wei.github.io/ai-bug-prompt-builder/) | Locally strip Bearer tokens, JWTs & API keys and format XML root-cause prompts |
+| [Chrome MV3 & Yellow Argon Checker](https://wei1212wei.github.io/chrome-mv3-manifest-checker/) | Audit `manifest.json` before Chrome Web Store submission & copy Privacy Tab justifications |
+| [CWS Privacy Policy Generator](https://wei1212wei.github.io/chrome-extension-privacy-generator/) | Generate `privacy.html` & Chrome Web Store Limited Use disclosures |
 
-## 🚀 Boilerplates & Kits (25% Off Auto-Applied)
-- 🎁 **[Free $0+ Indie Builder & Freelancer Starter Pack](https://weiwave3.gumroad.com/l/dpxrvc)**
-- 🚀 **[Zero-Backend Indie Shipping Kit (MV3 + Local-First Web — $6.75)](https://weiwave3.gumroad.com/l/zero-backend-kit/LAUNCH25)**
-- 💼 **[2026 台灣接案全套 Word／Excel 實戰包（約 NT$223）](https://weiwave3.gumroad.com/l/tw-freelance-kit/LAUNCH25)**
-- ✍️ **Medium Technical Articles (13+ Free Stories)**: https://medium.com/@wei1212wei
+### Global Freelancer & Career Tools (Free, MIT)
+
+| Tool | What it does |
+| :--- | :--- |
+| [2027 Job Offer & Total Comp Comparator](https://wei1212wei.github.io/job-offer-comparator/) | Compare Current Job vs 2 offers by true net hourly pay after tax & commute + counter-offer email |
+| [Freelance Contract Generator](https://wei1212wei.github.io/freelance-contract-generator/) | Plain-English agreement with deposit, late fee, revision cap, kill fee & IP-on-payment (print to PDF) |
+| [Multi-Currency Freelance Invoice PDF](https://wei1212wei.github.io/freelance-invoice-pdf/) | Zero-watermark A4/Letter invoice PDFs in USD, EUR, GBP, CAD, AUD, TWD & JPY |
+| [Freelance Hourly Rate & Quarterly Tax Calc](https://wei1212wei.github.io/freelance-rate-calculator/) | Calculate real billable rates, Q1–Q4 tax reserves & reverse-audit flat-fee offers |
+
+### Taiwan Workplace & Freelancer Tools（繁體中文・純本機不上傳）
+
+| 工具 | 功能說明 |
+| :--- | :--- |
+| [台灣接案正式報價單 A4 PDF 產生器](https://wei1212wei.github.io/tw-quote-generator/) | 支援未稅／外加 5%／含稅反推，內建訂金與防改稿條款＋LINE 報價摘要 |
+| [台灣勞務報酬單 A4 PDF 產生器](https://wei1212wei.github.io/tw-labor-receipt/) | 自動算 9A/9B/50 扣繳與 2.11% 二代健保、證件浮水印與無浮水印 PDF |
+| [台灣身分證影本防盜浮水印工具](https://wei1212wei.github.io/tw-id-watermark/) | EXIF 自動轉正、輕量 `<500KB` JPG 與 A4 PDF 匯出 |
+| [台灣年終獎金扣繳 5%＋特休折現計算機](https://wei1212wei.github.io/tw-year-end-calc/) | 試算 88,501 預扣、4 倍投保額健保差額與未休特休換現 |
+| [台灣接案實拿與反推報價計算機](https://wei1212wei.github.io/tw-freelance-calc/) | 輸入目標實拿反推含扣繳／二代健保之應報價 |
+| [台灣接案防殺價・催款 LINE 話術產生器](https://wei1212wei.github.io/tw-freelance-scripts/) | 6 大情境 × 3 種語氣一鍵複製 |
+
+### Live Chrome Web Store Extensions (MV3)
+
+- **[FixPacket](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh)** — 1-click screenshot + console error + failed API payload packer for AI coding agents
+- **[PromptSlash](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod)** — Local-first `/slash` prompt launcher with variables for ChatGPT, Claude & Gemini
