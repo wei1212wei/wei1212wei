@@ -2,7 +2,7 @@
 
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-- **All 16 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **All 19 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
@@ -22,6 +22,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | Tool | What it does |
 | :--- | :--- |
+| [Gumroad vs. Lemon Squeezy vs. Paddle vs. Polar vs. Stripe Fee Calc](https://wei1212wei.github.io/creator-fee-calculator/) | Compare net payout per sale, effective fee %, annual MoR savings & reverse target-net prices |
 | [2027 Job Offer & Total Comp Comparator](https://wei1212wei.github.io/job-offer-comparator/) | Compare Current Job vs 2 offers by true net hourly pay after tax & commute + counter-offer email |
 | [Freelance Contract Generator](https://wei1212wei.github.io/freelance-contract-generator/) | Plain-English agreement with deposit, late fee, revision cap, kill fee & IP-on-payment (print to PDF) |
 | [Multi-Currency Freelance Invoice PDF](https://wei1212wei.github.io/freelance-invoice-pdf/) | Zero-watermark A4/Letter invoice PDFs in USD, EUR, GBP, CAD, AUD, TWD & JPY |
@@ -31,6 +32,8 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | 工具 | 功能說明 |
 | :--- | :--- |
+| [台灣租屋電費新制超收檢核＆18 萬省稅計算機](https://wei1212wei.github.io/tw-rent-electricity-calc/) | 依台電平均電價檢核房東超收＋禮貌對帳 LINE 話術＋18 萬特別扣除額（含 20% 排富）試算 |
+| [台灣每月實領薪資、勞退自提 6% 節稅＆加班費計算機](https://wei1212wei.github.io/tw-salary-calc/) | 拆算勞健保自付、自提 6% 省稅額與勞基法第 24 條平日／休息日／國定假日加班費 |
 | [台灣接案正式報價單 A4 PDF 產生器](https://wei1212wei.github.io/tw-quote-generator/) | 支援未稅／外加 5%／含稅反推，內建訂金與防改稿條款＋LINE 報價摘要 |
 | [台灣勞務報酬單 A4 PDF 產生器](https://wei1212wei.github.io/tw-labor-receipt/) | 自動算 9A/9B/50 扣繳與 2.11% 二代健保、證件浮水印與無浮水印 PDF |
 | [台灣身分證影本防盜浮水印工具](https://wei1212wei.github.io/tw-id-watermark/) | EXIF 自動轉正、輕量 `<500KB` JPG 與 A4 PDF 匯出 |
