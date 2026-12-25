@@ -6,6 +6,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 - **Flagship MIT Starter Repos (`v1.0.0`):**
   - [claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit) — drop-in `.claude/settings.json`, `guard-bash.sh`, `guard-main-push.sh`, `SKILL.md` & `AGENTS.md`
   - [mcp-server-minimal-starter](https://github.com/wei1212wei/mcp-server-minimal-starter) — zero-dependency Node.js 18+ stdio MCP server with end-to-end JSON-RPC tests
+  - [llm-prompt-eval-starter](https://github.com/wei1212wei/llm-prompt-eval-starter) — zero-dependency Node.js 18+ LLM prompt regression eval runner & GitHub Actions CI
   - [chrome-mv3-zero-backend-starter](https://github.com/wei1212wei/chrome-mv3-zero-backend-starter) — review-friendly MV3 boilerplate + `privacy.html` + CWS preflight CLI
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
