@@ -3,7 +3,7 @@
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
 - **All 27 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
-- **Flagship MIT Starter Repo:** [claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit) (drop-in `.claude/settings.json`, `guard-bash.sh`, `guard-main-push.sh`, `SKILL.md`, Cursor `.mdc` & `AGENTS.md`)
+- **Flagship MIT Starter Repos:** [claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit) (`.claude/settings.json`, `guard-bash.sh`, `guard-main-push.sh`, `SKILL.md` & `AGENTS.md`) · [chrome-mv3-zero-backend-starter](https://github.com/wei1212wei/chrome-mv3-zero-backend-starter) (MV3 boilerplate + `privacy.html` + CWS preflight CLI)
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
