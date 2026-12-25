@@ -2,7 +2,7 @@
 
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-- **All 21 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **All 22 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
@@ -17,6 +17,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 | [LLM Token Counter & API Cost Calculator](https://wei1212wei.github.io/llm-token-cost-calculator/) | Count EN/Code/CJK tokens locally, simulate 90% prompt caching & compare 8 models (Claude 4, GPT-4.1, Gemini 2.5, DeepSeek V3) |
 | [AGENTS.md / CLAUDE.md Generator](https://wei1212wei.github.io/agents-md-generator/) | Generate concise (`<35`-line) stack-specific AI coding guardrails |
 | [AI Bug Report Prompt Builder](https://wei1212wei.github.io/ai-bug-prompt-builder/) | Locally strip Bearer tokens, JWTs & API keys and format XML root-cause prompts |
+| [CWS Icon (16-128px ZIP) & Promo Tile Generator](https://wei1212wei.github.io/chrome-store-asset-generator/) | Generate 4 extension PNG icons in 1 local ZIP + opaque 1280×800 screenshots & 440×280 / 1400×560 promo tiles |
 | [Chrome MV3 & Yellow Argon Checker](https://wei1212wei.github.io/chrome-mv3-manifest-checker/) | Audit `manifest.json` before Chrome Web Store submission & copy Privacy Tab justifications |
 | [CWS Privacy Policy Generator](https://wei1212wei.github.io/chrome-extension-privacy-generator/) | Generate `privacy.html` & Chrome Web Store Limited Use disclosures |
 
@@ -35,7 +36,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 | 工具 | 功能說明 |
 | :--- | :--- |
 | [台灣租屋電費新制超收檢核＆18 萬省稅計算機](https://wei1212wei.github.io/tw-rent-electricity-calc/) | 依台電平均電價檢核房東超收＋禮貌對帳 LINE 話術＋18 萬特別扣除額（含 20% 排富）試算 |
-| [台灣每月實領薪資、勞退自提 6% 節稅＆加班費計算機](https://wei1212wei.github.io/tw-salary-calc/) | 拆算勞健保自付、自提 6% 省稅額與勞基法第 24 條平日／休息日／國定假日加班費 |
+| [台灣每月實領薪資、勞退自提 6% 節稅＆加班費計算機](https://wei1212wei.github.io/tw-salary-calc/) | 拆算勞健保自付、自提 6% 節稅金額與勞基法第 24 條平日／休息日／國定假日加班費 |
 | [台灣接案正式報價單 A4 PDF 產生器](https://wei1212wei.github.io/tw-quote-generator/) | 支援未稅／外加 5%／含稅反推，內建訂金與防改稿條款＋LINE 報價摘要 |
 | [台灣勞務報酬單 A4 PDF 產生器](https://wei1212wei.github.io/tw-labor-receipt/) | 自動算 9A/9B/50 扣繳與 2.11% 二代健保、證件浮水印與無浮水印 PDF |
 | [台灣身分證影本防盜浮水印工具](https://wei1212wei.github.io/tw-id-watermark/) | EXIF 自動轉正、輕量 `<500KB` JPG 與 A4 PDF 匯出 |
