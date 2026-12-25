@@ -2,7 +2,7 @@
 
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-- **All 23 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **All 24 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
@@ -26,6 +26,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | Tool | What it does |
 | :--- | :--- |
+| [2026–2027 US 1099 & Self-Employment Tax Calculator](https://wei1212wei.github.io/freelance-1099-tax-calc/) | Official 2026/2027 IRS brackets, 15.3% Schedule SE, 20% QBI, W-2 SS cap & 1-click `.ics` 1040-ES reminders |
 | [Gumroad vs. Lemon Squeezy vs. Paddle vs. Polar vs. Stripe Fee Calc](https://wei1212wei.github.io/creator-fee-calculator/) | Compare net payout per sale, effective fee %, annual MoR savings & reverse target-net prices |
 | [2027 Job Offer & Total Comp Comparator](https://wei1212wei.github.io/job-offer-comparator/) | Compare Current Job vs 2 offers by true net hourly pay after tax & commute + counter-offer email |
 | [Freelance Contract Generator](https://wei1212wei.github.io/freelance-contract-generator/) | Plain-English agreement with deposit, late fee, revision cap, kill fee & IP-on-payment (print to PDF) |
