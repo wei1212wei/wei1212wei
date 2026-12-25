@@ -2,7 +2,7 @@
 
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-- **All 20 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **All 21 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
@@ -12,6 +12,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | Tool | What it does |
 | :--- | :--- |
+| [Repo2Prompt Local — Codebase-to-XML Packer](https://wei1212wei.github.io/repo-to-prompt-local/) | Zero-upload folder-to-XML prompt packer with auto secret redaction & per-file token budget |
 | [MCP Tool JSON Schema Builder & Config Linter](https://wei1212wei.github.io/mcp-schema-builder/) | Build strict MCP `inputSchema` + TS Zod / Python FastMCP stubs & lint `mcp.json` locally |
 | [LLM Token Counter & API Cost Calculator](https://wei1212wei.github.io/llm-token-cost-calculator/) | Count EN/Code/CJK tokens locally, simulate 90% prompt caching & compare 8 models (Claude 4, GPT-4.1, Gemini 2.5, DeepSeek V3) |
 | [AGENTS.md / CLAUDE.md Generator](https://wei1212wei.github.io/agents-md-generator/) | Generate concise (`<35`-line) stack-specific AI coding guardrails |
