@@ -12,7 +12,8 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | Tool | What it does |
 | :--- | :--- |
-| [Claude Code Hooks & Permissions Studio](https://wei1212wei.github.io/claude-hooks-builder/) | Visual `.claude/settings.json` builder, `PreToolUse` bash guardrail ZIP kit & 12-rule local security auditor |
+| [Log & Prompt Secret Redactor + .env.example Sanitizer](https://wei1212wei.github.io/env-secret-redactor/) | Scrub API keys, JWTs & DB passwords in browser RAM + catch `NEXT_PUBLIC_`/`VITE_` secret leaks |
+| [Claude Code Hooks & Permissions Studio](https://wei1212wei.github.io/claude-hooks-builder/) | Visual `.claude/settings.json` builder, `PreToolUse` bash & `main/master` push guard ZIP kit + local security auditor |
 | [Repo2Prompt Local — Codebase-to-XML Packer](https://wei1212wei.github.io/repo-to-prompt-local/) | Zero-upload folder-to-XML prompt packer with auto secret redaction & per-file token budget |
 | [MCP Tool JSON Schema Builder & Config Linter](https://wei1212wei.github.io/mcp-schema-builder/) | Build strict MCP `inputSchema` + TS Zod / Python FastMCP stubs & lint `mcp.json` locally |
 | [LLM Token Counter & API Cost Calculator](https://wei1212wei.github.io/llm-token-cost-calculator/) | Count EN/Code/CJK tokens locally, simulate 90% prompt caching & compare 8 models (Claude 4, GPT-4.1, Gemini 2.5, DeepSeek V3) |
