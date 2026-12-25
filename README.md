@@ -2,7 +2,7 @@
 
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-- **All 24 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **All 25 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
@@ -37,6 +37,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | 工具 | 功能說明 |
 | :--- | :--- |
+| [2027 台灣新制資遣費、離職預告期＆失業給付計算機](https://wei1212wei.github.io/tw-severance-calc/) | 勞動部新制資遣費公式、預告期與預告工資、2027 就保上限 50,600 失業給付與提早就業津貼＋離職範本 |
 | [台灣租屋電費新制超收檢核＆18 萬省稅計算機](https://wei1212wei.github.io/tw-rent-electricity-calc/) | 依台電平均電價檢核房東超收＋禮貌對帳 LINE 話術＋18 萬特別扣除額（含 20% 排富）試算 |
 | [台灣每月實領薪資、勞退自提 6% 節稅＆加班費計算機](https://wei1212wei.github.io/tw-salary-calc/) | 拆算勞健保自付、自提 6% 省稅額與勞基法第 24 條平日／休息日／國定假日加班費 |
 | [台灣接案正式報價單 A4 PDF 產生器](https://wei1212wei.github.io/tw-quote-generator/) | 支援未稅／外加 5%／含稅反推，內建訂金與防改稿條款＋LINE 報價摘要 |
