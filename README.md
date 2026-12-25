@@ -2,7 +2,7 @@
 
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-- **All 25 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **All 26 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
@@ -12,6 +12,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | Tool | What it does |
 | :--- | :--- |
+| [Agent SKILL.md & Cursor .mdc Studio + Linter](https://wei1212wei.github.io/ai-skill-builder/) | Export `.claude/skills/SKILL.md`, `.cursor/rules/*.mdc` & `/command` in 1 local ZIP + 10-rule trigger & bloat linter |
 | [Log & Prompt Secret Redactor + .env.example Sanitizer](https://wei1212wei.github.io/env-secret-redactor/) | Scrub API keys, JWTs & DB passwords in browser RAM + catch `NEXT_PUBLIC_`/`VITE_` secret leaks |
 | [Claude Code Hooks & Permissions Studio](https://wei1212wei.github.io/claude-hooks-builder/) | Visual `.claude/settings.json` builder, `PreToolUse` bash & `main/master` push guard ZIP kit + local security auditor |
 | [Repo2Prompt Local — Codebase-to-XML Packer](https://wei1212wei.github.io/repo-to-prompt-local/) | Zero-upload folder-to-XML prompt packer with auto secret redaction & per-file token budget |
