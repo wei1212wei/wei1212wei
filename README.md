@@ -2,7 +2,7 @@
 
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-- **All 28 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **All 29 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Flagship MIT Starter Repos (All 0-Dep + Green CI):**
   - [mcp-ci-inspector](https://github.com/wei1212wei/mcp-ci-inspector) (`v1.0.0`) — zero-dependency stdio MCP server CI auditor catching `stdout` framing bugs, schema drift, unhandled errors & secret leaks (Node/Python/Go/Rust)
   - [git-agent-hooks](https://github.com/wei1212wei/git-agent-hooks) (`v1.0.0`) — zero-Husky native Git `pre-commit` & `pre-push` guardrails blocking `.env`/secrets/conflicts & direct pushes to `main` across Claude Code, Cursor, Codex & terminals
@@ -20,6 +20,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | Tool | What it does |
 | :--- | :--- |
+| [AI SaaS Pricing, LLM Gross Margin & Power-User Cap Calculator](https://wei1212wei.github.io/ai-saas-pricing-calc/) | Model Claude/GPT-4.1/Gemini/DeepSeek API COGS, cache savings, MoR fees, negative-margin power users & fair-use caps locally |
 | [Agent SKILL.md & Cursor .mdc Studio + Linter](https://wei1212wei.github.io/ai-skill-builder/) | Export `.claude/skills/SKILL.md`, `.cursor/rules/*.mdc` & `/command` in 1 local ZIP + 10-rule trigger & bloat linter |
 | [Log & Prompt Secret Redactor + .env.example Sanitizer](https://wei1212wei.github.io/env-secret-redactor/) | Scrub API keys, JWTs & DB passwords in browser RAM + catch `NEXT_PUBLIC_`/`VITE_` secret leaks |
 | [Claude Code Hooks & Permissions Studio](https://wei1212wei.github.io/claude-hooks-builder/) | Visual `.claude/settings.json` builder, `PreToolUse` bash & `main/master` push guard ZIP kit + local security auditor |
