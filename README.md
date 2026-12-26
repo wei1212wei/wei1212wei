@@ -3,11 +3,12 @@
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
 - **All 27 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
-- **Flagship MIT Starter Repos (`v1.0.0`):**
-  - [claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit) — drop-in `.claude/settings.json`, `guard-bash.sh`, `guard-main-push.sh`, `SKILL.md` & `AGENTS.md`
-  - [mcp-server-minimal-starter](https://github.com/wei1212wei/mcp-server-minimal-starter) — zero-dependency Node.js 18+ stdio MCP server with end-to-end JSON-RPC tests
-  - [llm-prompt-eval-starter](https://github.com/wei1212wei/llm-prompt-eval-starter) — zero-dependency Node.js 18+ LLM prompt regression eval runner & GitHub Actions CI
-  - [chrome-mv3-zero-backend-starter](https://github.com/wei1212wei/chrome-mv3-zero-backend-starter) — review-friendly MV3 boilerplate + `privacy.html` + CWS preflight CLI
+- **Flagship MIT Starter Repos (All 0-Dep + Green CI):**
+  - [claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit) (`v1.0.1`) — fail-closed `.claude/settings.json`, `guard-bash.sh`, `guard-main-push.sh`, `SKILL.md` & `AGENTS.md`
+  - [mcp-server-minimal-starter](https://github.com/wei1212wei/mcp-server-minimal-starter) (`v1.0.0`) — zero-dependency Node.js 18+ stdio MCP server with end-to-end JSON-RPC tests
+  - [llm-prompt-eval-starter](https://github.com/wei1212wei/llm-prompt-eval-starter) (`v1.1.0`) — zero-dependency LLM prompt regression eval runner (hard-fail `assert` vs soft `warn`)
+  - [ai-context-budget-cli](https://github.com/wei1212wei/ai-context-budget-cli) (`v1.0.0`) — zero-dependency terminal & CI repo token budget, agent-rule bloat & secret-leak auditor
+  - [chrome-mv3-zero-backend-starter](https://github.com/wei1212wei/chrome-mv3-zero-backend-starter) (`v1.0.0`) — review-friendly MV3 boilerplate + `privacy.html` + CWS preflight CLI
 - **Downloadable Word/Excel Kits & Prompt Vaults (25% off code `LAUNCH25`):** https://weiwave3.gumroad.com/
 - **Free `$0+` Starter Pack:** https://weiwave3.gumroad.com/l/dpxrvc
 
