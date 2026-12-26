@@ -3,7 +3,8 @@
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
 - **All 30 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
-- **Flagship MIT Starter Repos (All 0-Dep + Green CI):**
+- **Flagship MIT Starter Repos (All 10 Zero-Dep + Green CI):**
+  - [agent-config-doctor](https://github.com/wei1212wei/agent-config-doctor) (`v1.0.0`) — all-in-one 0-dep CLI & CI auditor for `.claude/settings.json`, `.mcp.json`, `AGENTS.md` bloat, `SKILL.md`/`.mdc` & `.env`/`.gitignore` hygiene
   - [llm-rate-limit-guard](https://github.com/wei1212wei/llm-rate-limit-guard) (`v1.0.0`) — zero-dependency Node 18+ per-user LLM cost caps, automatic mini/Flash downgrade at 80% & RPM burst limiter for AI SaaS
   - [llm-structured-output-starter](https://github.com/wei1212wei/llm-structured-output-starter) (`v1.0.0`) — zero-dependency LLM JSON extractor, strict schema validator & surgical retry-with-repair harness (OpenAI/Anthropic/Gemini)
   - [mcp-ci-inspector](https://github.com/wei1212wei/mcp-ci-inspector) (`v1.1.0`) — zero-dependency stdio MCP server CI auditor catching `stdout` framing/DeprecationWarning leaks, schema drift & secret leaks + `guard-stdout.mjs` shim
