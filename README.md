@@ -2,7 +2,7 @@
 
 Building **100% client-side, zero-backend browser utilities and Chrome MV3 extensions** (MIT open source). Everything runs locally in your browser — zero sign-up, zero tracking, zero server uploads.
 
-- **All 27 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
+- **All 28 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Flagship MIT Starter Repos (All 0-Dep + Green CI):**
   - [mcp-ci-inspector](https://github.com/wei1212wei/mcp-ci-inspector) (`v1.0.0`) — zero-dependency stdio MCP server CI auditor catching `stdout` framing bugs, schema drift, unhandled errors & secret leaks (Node/Python/Go/Rust)
   - [git-agent-hooks](https://github.com/wei1212wei/git-agent-hooks) (`v1.0.0`) — zero-Husky native Git `pre-commit` & `pre-push` guardrails blocking `.env`/secrets/conflicts & direct pushes to `main` across Claude Code, Cursor, Codex & terminals
@@ -47,6 +47,7 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 | 工具 | 功能說明 |
 | :--- | :--- |
+| [2027 台灣 ETF 配息「二代健保 2.11% 避稅張數」＆ 54C 實領計算機](https://wei1212wei.github.io/tw-etf-dividend-calc/) | 依單次 54C 達 2 萬扣 2.11% 規定精算免扣安全張數（排除收益平準金）、懸崖扣費警示與 3 檔拆單省費模擬 |
 | [2027 台灣綜所稅（115 年度新制）＆ETF 股利 8.5%／28% 比較計算機](https://wei1212wei.github.io/tw-income-tax-calc/) | 115 年度免稅額 10.1 萬與新級距，自動 PK 股利退稅 vs 28% 分開計稅、18 萬租金排富與基本生活費差額 |
 | [2027 台灣新制資遣費、離職預告期＆失業給付計算機](https://wei1212wei.github.io/tw-severance-calc/) | 勞動部新制資遣費公式、預告期與預告工資、2027 就保上限 50,600 失業給付與提早就業津貼＋離職範本 |
 | [台灣租屋電費新制超收檢核＆18 萬省稅計算機](https://wei1212wei.github.io/tw-rent-electricity-calc/) | 依台電平均電價檢核房東超收＋禮貌對帳 LINE 話術＋18 萬特別扣除額（含 20% 排富）試算 |
