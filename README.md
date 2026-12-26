@@ -4,7 +4,8 @@ Building **100% client-side, zero-backend browser utilities and Chrome MV3 exten
 
 - **All 30 Free Tools Hub (EN / 繁體中文):** https://wei1212wei.github.io/
 - **Flagship MIT Starter Repos (All 0-Dep + Green CI):**
-  - [mcp-ci-inspector](https://github.com/wei1212wei/mcp-ci-inspector) (`v1.0.0`) — zero-dependency stdio MCP server CI auditor catching `stdout` framing bugs, schema drift, unhandled errors & secret leaks (Node/Python/Go/Rust)
+  - [llm-structured-output-starter](https://github.com/wei1212wei/llm-structured-output-starter) (`v1.0.0`) — zero-dependency LLM JSON extractor, strict schema validator & surgical retry-with-repair harness (OpenAI/Anthropic/Gemini)
+  - [mcp-ci-inspector](https://github.com/wei1212wei/mcp-ci-inspector) (`v1.1.0`) — zero-dependency stdio MCP server CI auditor catching `stdout` framing/DeprecationWarning leaks, schema drift & secret leaks + `guard-stdout.mjs` shim
   - [git-agent-hooks](https://github.com/wei1212wei/git-agent-hooks) (`v1.0.0`) — zero-Husky native Git `pre-commit` & `pre-push` guardrails blocking `.env`/secrets/conflicts & direct pushes to `main` across Claude Code, Cursor, Codex & terminals
   - [claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit) (`v1.0.1`) — fail-closed `.claude/settings.json`, `guard-bash.sh`, `guard-main-push.sh`, `SKILL.md` & `AGENTS.md`
   - [mcp-server-minimal-starter](https://github.com/wei1212wei/mcp-server-minimal-starter) (`v1.0.0`) — zero-dependency Node.js 18+ stdio MCP server with end-to-end JSON-RPC tests
